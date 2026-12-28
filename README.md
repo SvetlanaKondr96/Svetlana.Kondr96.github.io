@@ -1,2 +1,2 @@
-# svetlana.kondr96-qa.studio.io
+# svetlana.kondr96.github.io
 Сайт визитка HTML, CSS
