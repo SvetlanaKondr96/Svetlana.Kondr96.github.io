@@ -1,2 +1,2 @@
-# Svetlana123.github.io
+# SvetlanaKondr96.github.io
 Сайт визитка HTML, CSS
